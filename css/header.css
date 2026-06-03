@@ -1,3 +1,44 @@
+/* flex-direction: define a direção dos itens
+flex-direction: row | row-reverse | column | column-reverse
+row: esquerda para a direita
+row-reverse: direita para a esquerda
+column: mesmo que row, mas de cima para baixo
+column-reverse: mesmo que row-reverse mas de baixo para cima
+
+flex-wrap: controla quebra de linha
+nowrap (padrão): todos os flex items ficarão em uma só linha
+wrap: os flex items vão quebrar em multiplas linhas, de cima para baixo
+wrap-reverse: os flex items vão quebrar em multiplas linhas de baixo para cima
+
+justify-content: alinha itens ao longo do eixo principal
+flex-start
+flex-end
+center
+space-between
+space-around
+space-evenly
+
+align-items: alinha os itens no eixo transversal (vertical)
+flex-start
+flex-end
+center
+stretch
+baseline
+
+align-content: alinha as linhas (quando multiplas linhas existir) no eixo transversal (vertical)
+flex-start
+flex-end
+center
+stretch
+space-between
+space-around
+
+order: define a ordem visual dos itens, sem alterar o HTML
+
+flex-grow / flex-shrink: quanto o item pode crescer/encolher para oculpar espaço
+
+align-self: sobrescreve o alinhamento transversal do item individual */
+
 header {
   /* width: 100%; */
   /* height: 138px; */
@@ -7,6 +48,7 @@ header {
   justify-content: space-between;
   align-items: flex-start;
   padding: 37px 48px;
+  position: relative;
 }
 
 .navegation-menu {
@@ -18,6 +60,13 @@ header {
   width: 68px;
   height: 64px;
   /* margin: 37px 0 0 48px; */
+}
+
+input[type='checkbox']:checked ~ nav {
+    display: block;
+    position: absolute;
+    top: 100%;
+    left: 0px;
 }
 
 nav {
