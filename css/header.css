@@ -67,8 +67,23 @@ input[type='checkbox']:checked ~ nav {
     position: absolute;
     top: 100%;
     left: 0px;
+    width: 100%;
+    background-color: var(--background-tertiary-color);
 }
 
 nav {
   display: none;
+}
+
+.list-links {
+  list-style: none; /* para tirar as bolinhas dos links */
+}
+
+.list-links li {
+  margin: 1rem 0;
+}
+
+.list-links li a {
+  color: var(--text-secondary-color);
+  text-decoration: none; /* tira o negrito dos links */
 }
