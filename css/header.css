@@ -47,7 +47,7 @@ header {
   flex-direction: row;
   justify-content: space-between;
   align-items: flex-start;
-  padding: 37px 48px;
+  padding: 38px 48px;
   position: relative;
 }
 
@@ -60,6 +60,14 @@ header {
   width: 68px;
   height: 64px;
   /* margin: 37px 0 0 48px; */
+}
+
+.img-mobile {
+    display: block;
+}
+
+.img-desktop {
+    display: none;
 }
 
 input[type='checkbox']:checked ~ nav {
@@ -91,6 +99,10 @@ nav {
 }
 
 @media screen and (min-width: 768px) {
+    header {
+        padding: 38px 60px;
+    }
+
     .navegation-menu {
         margin-top: 0;
         width: 467px;
@@ -113,5 +125,34 @@ nav {
 
     .navegation-menu ul li {
         margin: 0;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    header {
+        padding: 38px 120px;
+    }
+
+    .logo {
+        width: 260px;
+        height: 64px;
+    }
+
+    .img-mobile {
+        display: none;
+    }
+
+    .img-desktop {
+        display: block;
+    }
+
+    .navegation-menu a:hover {
+        color: var(--primary-color);
+    }
+}
+
+@media screen and (min-width: 1920px) {
+    header {
+        padding: 38px 160px;
     }
 }
