@@ -8,10 +8,10 @@
 
 .hero-text {
   margin: 0;
-  padding: 88px 24px;
+  padding: 5.5rem 1.5rem;
   text-align: center;
   font-weight: var(--text-weigh);
-  font-size: 20px;
+  font-size: 1.25rem;
   line-height: 1.5;
 }
 
@@ -23,7 +23,7 @@
   }
 
   .hero-text {
-    padding: 68px 60px;
+    padding: 4.25rem 3.75rem;
     font-size: 1.5;
   }
 }
@@ -35,13 +35,13 @@
   }
 
   .hero-text {
-    padding: 88px 120px;
+    padding: 5.5rem 7.5rem;
     line-height: 1.5;
   }
 }
 
 @media screen and (min-width: 1920px) {
   .hero-text {
-    padding: 88px 160px;
+    padding: 5.5rem 10rem;
   }
 }
