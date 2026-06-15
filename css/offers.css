@@ -21,6 +21,11 @@
 }
 
 .san-andreas {
+    background: url(../img/bg-card-japao.jpg) no-repeat;
+    background-size: cover;
+}
+
+.san-andres {
     background: url(../img/bg-card-sandre.jpg) no-repeat;
     background-size: cover;
 }
@@ -33,6 +38,14 @@
 .manaus {
     background: url(../img/bg-card-manaus.jpg) no-repeat;
     background-size: cover;
+}
+
+.card header {
+    display: block;
+    background-color: transparent;
+    position: static;
+    padding: 0;
+    margin-bottom: 24px;
 }
 
 .card header p {
@@ -86,9 +99,9 @@
     }
 }
 
-@media screen and (min-width: 1440px) {
+@media screen and (min-width:1440px) {
     .card {
-        width: 588px;
+        width: 488px;
     }
 }
 
