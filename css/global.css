@@ -47,6 +47,7 @@ body {
   font-size: 28px;
   font-weight: var(--title-weight);
   text-align: center;
+  margin-top: 88px;
 }
 
 .section-title hr {
