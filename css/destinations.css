@@ -1,56 +1,90 @@
 .destinations {
-    width: 312px;
-    margin: 0 auto;
+  width: 312px;
+  margin: 0 auto;
 }
 
 .destination-items {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 24px;
-}
-
-.destinations .item header {
-    background-color: transparent;
-    display: block;
-    position: static;
-    padding: 0;
-    margin-bottom: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
 }
 
 .destinations .item .img-item {
-    width: 100%;
-    height: 360px;
+  width: 100%;
+  height: 360px;
 }
 
 .destinations .item .tokyo {
-    background: url(../img/destino-tokyo-mobile.jpg) no-repeat;
-    background-size: cover;
+  background: url(../img/destino-tokyo-mobile.jpg) no-repeat;
+  background-size: cover;
 }
 
 .destinations .item .osaka {
-    background: url(../img/destino-osaka-mobile.jpg) no-repeat;
-    background-size: cover;
+  background: url(../img/destino-osaka-mobile.jpg) no-repeat;
+  background-size: cover;
 }
 
 .destinations .item header h4 {
-    font-size: 28px;
-    font-weight: var(--title-weight);
-    margin: 24px 0;
+  font-size: 28px;
+  font-weight: var(--title-weight);
+  margin: 24px 0;
 }
 
 .destinations .item header p {
-    font-size: 20px;
-    line-height: 32px;
-    font-weight: var(--text-weight);
-    margin-bottom: 24px;
+  font-size: 20px;
+  line-height: 32px;
+  font-weight: var(--text-weight);
+  margin-bottom: 24px;
 }
 
 .destinations .button {
-    width: 100%;
-    text-align: center;
+  width: 100%;
 }
 
 @media screen and (min-width: 768px) {
-    
+  .destinations {
+    width: 648px;
+  }
+
+  .destinations .item .tokyo {
+    background: url(../img/destino-tokyo-tablet.jpg) no-repeat;
+    background-size: cover;
+  }
+
+  .destinations .item .osaka {
+    background: url(../img/destino-osaka-tablet.jpg) no-repeat;
+    background-size: cover;
+  }
+
+  .destinations .button {
+    width: 280px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .destinations {
+    width: 900px;
+  }
+
+  .destinations .item .tokyo {
+    background: url(../img/destino-tokyo-desktop.jpg) no-repeat;
+    background-size: cover;
+  }
+
+  .destinations .item .osaka {
+    background: url(../img/destino-osaka-desktop.jpg) no-repeat;
+    background-size: cover;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .destinations {
+    width: 1200px;
+  }
+
+  .destination-items {
+    display: flex;
+    flex-direction: row;
+  }
 }
