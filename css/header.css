@@ -39,7 +39,7 @@ flex-grow / flex-shrink: quanto o item pode crescer/encolher para oculpar espaç
 
 align-self: sobrescreve o alinhamento transversal do item individual */
 
-header {
+.main-header {
   /* width: 100%; */
   /* height: 138px; */
   background-color: var(--background-tertiary-color);
