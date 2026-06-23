@@ -1,0 +1,144 @@
+/*
+display: Define o elemento como um contêiner de grade
+gid: gera uma grade em nivel de bloco
+inline-grid: gera uma grade em nivel de linha
+
+grid-template-columns e grid-template-rows: Define as colunas
+e linhas da grade com um alista de valores separados por espaços. Os
+valores representam o tamanho da trilha, e o espaço entre eles 
+representa a linha da grade.
+.container {
+    display: grid;
+    grid-template-columns: 40px 50px auto 50px 40px;
+    grid-template-rows: 25% 100px auto;
+
+grid-template-area: Permite que você defina áreas nomeadas no grid,
+facilitando a organização de elementos filhos em regiões especificas do layout.
+.item-a {
+    grid-area: header;
+}
+.item-b {
+    grid-area: main;
+}
+.item-c {
+    grid-area: sidebar;
+}
+item-c {
+    grid-area: footer;
+}
+
+.container {
+    display:grid;
+    grid-template-column: 1fr 3fr
+    grid-template-rows: 200px 500px 200px;
+    grid-template-areas:
+        "header header header header"
+        "main main . sidebar"
+        "footer footer footer footer"
+}
+
+justify-items: alinha itens da grade ao longo da linha
+start: alinha ao inicio de celula
+end: alinha ao final da celula
+center: alinha ao centro da celula
+stretch: preenche todo espaço da célula
+
+align-items: alinha itens da grade ao longo da coluna
+start alinha verticalmente ao inicio da celula
+end: alinha verticalmente ao final da celula
+center: alinha verticalmente ao centro da celula
+stretch: preenche todo espaço de altura da célula
+
+propriedade do item
+grid-column-start / grid-column-end / grid-row-start / grid-row-end::
+Determina a localização de um item de grade dentro da grade
+.item-a {
+    grid-column-start: 2;
+    grid-column-end: five;
+    grid-row-start: row1-start;
+    grid-row-end: 3;
+}
+
+align-self: Alinha um item de grade dentro de uma célula ao longo do bloco (coluna)
+start: alinha verticalmente ao inicio da celula
+end: alinha verticalmente ao final da celula
+center: alinha verticalmente ao centro da celula
+stretch: preenche todo espaço de altura da célula
+
+*/
+
+.payments .content-container .image-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  height: 460px;
+  gap: 24px;
+  margin-top: 24px;
+  width: 100%;
+}
+
+.payments .content-container .image-content .bag {
+  background: url(../img/bag-mobile.png) no-repeat;
+  background-size: cover;
+}
+
+.payments .content-container .image-content .passport {
+  background: url(../img/passport-mobile.png) no-repeat;
+  background-size: cover;
+}
+
+.payments .content-container .image-content .people {
+  background: url(../img/people-mobile.png) no-repeat;
+  background-size: cover;
+}
+
+.payments .content-container .image-content .colspan-2 {
+  grid-column: span 2;
+}
+
+@media screen and (min-width: 768px) {
+  .payments .content-container .image-content {
+    width: 648px;
+  }
+
+  .payments .content-container .image-content .bag {
+    background: url(../img/bag-tablet.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .payments .content-container .image-content .passport {
+    background: url(../img/passport-tablet.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .payments .content-container .image-content .people {
+    background: url(../img/people-tablet.png) no-repeat;
+    background-size: cover;
+    background-position: center;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .payments .content-container .image-content {
+    width: 100%;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .payments .content-container {
+    display: flex;
+  }
+
+  .payments .content-container {
+    justify-content: space-between;
+  }
+
+  .payments .content-container .text-content {
+    width: 360px;
+  }
+
+  .payments .content-container .image-content {
+    width: 790px;
+  }
+}
