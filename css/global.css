@@ -88,8 +88,7 @@ section.hero {
 
 .content-title {
   font-size: 28px;
-  margin: 0;
-  margin: 24px 0;
+  margin-bottom: 24px;
 }
 
 .content-text {

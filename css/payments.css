@@ -128,9 +128,6 @@ stretch: preenche todo espaço de altura da célula
 @media screen and (min-width: 1440px) {
   .payments .content-container {
     display: flex;
-  }
-
-  .payments .content-container {
     justify-content: space-between;
   }
 
@@ -140,5 +137,6 @@ stretch: preenche todo espaço de altura da célula
 
   .payments .content-container .image-content {
     width: 790px;
+    margin: 0;
   }
 }
