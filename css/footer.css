@@ -1,0 +1,26 @@
+.contacts {
+  background-color: var(--background-tertiary-color);
+}
+.contacts .contact-img {
+  background: url(../img/footer.png) no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 476px;
+}
+
+.contacts .hours {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  height: 348px;
+  color: var(--background-secondary-color);
+  margin: 32px 24px 0;
+  text-align: center;
+}
+
+.contacts .img-jornada-viagem {
+    background: url(../img/jornada-viagem-branco.png) no-repeat;
+    width: 162px;
+    height: 40px;
+}
