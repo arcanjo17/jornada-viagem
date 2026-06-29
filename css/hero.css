@@ -1,7 +1,13 @@
 .hero .hero-img,
 .bottom-hero .hero-img {
-    width: 100%;
     height: 400px;
+    display: block;
+}
+
+.bottom-hero {
+  margin: 0;
+  padding: 0;
+  width: 100%;
 }
 
 .hero .hero-img {
