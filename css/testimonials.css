@@ -17,6 +17,11 @@
   gap: 24px;
 }
 
+.testimonials footer img {
+  width: 86px;
+  height: 86px;
+}
+
 .testimonials .profile-content h3 {
   margin: 8px 0;
   font-size: 20px;

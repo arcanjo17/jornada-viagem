@@ -1,21 +1,27 @@
 .hero .hero-img,
-.bottom-hero .hero-img {
-    height: 400px;
-    display: block;
+.bottom-hero .hero-img,
+.bottom-hero-pacotes .hero-img {
+  height: 400px;
+  display: block;
 }
 
-.bottom-hero {
+.bottom-hero,
+.bottom-hero-pacotes {
   margin: 0;
   padding: 0;
   width: 100%;
 }
 
 .hero .hero-img {
-    background: url(../img/hero-mobile.jpg) no-repeat center / cover;    
+  background: url(../img/hero-mobile.jpg) no-repeat center / cover;
 }
 
 .bottom-hero .hero-img {
-    background: url(../img/footer-mobile.png) no-repeat center / cover;
+  background: url(../img/footer-mobile.png) no-repeat center / cover;
+}
+
+.bottom-hero-pacotes .hero-img {
+  background: url(../img/img-pacotes-mobile.png) no-repeat center / cover;
 }
 
 .hero-text {
@@ -38,6 +44,11 @@
     background: url(../img/footer-tablet.png) no-repeat center / cover;
   }
 
+  .bottom-hero-pacotes .hero-img {
+    height: 400px;
+    background: url(../img/img-pacotes-tablet.png) no-repeat center / cover;
+  }
+
   .hero-text {
     padding: 88px 60px;
     font-size: 32px;
@@ -52,6 +63,11 @@
   .bottom-hero .hero-img {
     height: 600px;
     background: url(../img/footer-desktop.png) no-repeat center / cover;
+  }
+
+  .bottom-hero .hero-img {
+    height: 600px;
+    background: url(../img/img-pacotes-desktop.png) no-repeat center / cover;
   }
 
   .hero-text {

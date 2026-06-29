@@ -95,6 +95,26 @@ stretch: preenche todo espaço de altura da célula
   grid-column: span 2;
 }
 
+.payments .content-container .image-content .kaichieh {
+  background: url(../img/japao1-mobile.png) no-repeat center / cover;
+}
+
+.payments .content-container .image-content .david {
+  background: url(../img/japao2-mobile.png) no-repeat center / cover;
+}
+
+.payments .content-container .image-content .dsd {
+  background: url(../img/japao3-mobile.png) no-repeat center / cover;
+}
+
+.payments .content-container h3 {
+  font-size: 40px;
+}
+
+.payments .content-container h4 {
+  font-size: 28px;
+}
+
 @media screen and (min-width: 768px) {
   .payments .content-container .image-content {
     width: 648px;
@@ -116,6 +136,18 @@ stretch: preenche todo espaço de altura da célula
     background: url(../img/people-tablet.png) no-repeat;
     background-size: cover;
     background-position: center;
+  }
+
+  .payments .content-container .image-content .kaichieh {
+    background: url(../img/japao1-tablet.png) no-repeat center / cover;
+  }
+
+  .payments .content-container .image-content .david {
+    background: url(../img/japao2-tablet.png) no-repeat center / cover;
+  }
+
+  .payments .content-container .image-content .dsd {
+    background: url(../img/japao3-tablet.png) no-repeat center / cover;
   }
 }
 
