@@ -70,6 +70,10 @@ align-self: sobrescreve o alinhamento transversal do item individual */
     display: none;
 }
 
+.main-header li a.active {
+    text-decoration: underline;
+}
+
 input[type='checkbox']:checked ~ nav {
     display: block;
     position: absolute;
