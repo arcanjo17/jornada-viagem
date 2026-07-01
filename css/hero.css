@@ -20,10 +20,6 @@
   background: url(../img/footer-mobile.png) no-repeat center / cover;
 }
 
-.bottom-hero-pacotes .hero-img {
-  background: url(../img/img-pacotes-mobile.png) no-repeat center / cover;
-}
-
 .hero-text {
   padding: 88px 24px;
   margin: 0;
@@ -37,6 +33,10 @@
 .travel-packages .hero-img {
   background: url(../img/conheca-japao.png) no-repeat center / cover;
   height: 460px;
+}
+
+.bottom-hero-pacotes .hero-img {
+  background: url(../img/img-pacotes-mobile.png) no-repeat center / cover;
 }
 
 .travel-packages .hero-content {
@@ -110,16 +110,12 @@
     background: url(../img/footer-desktop.png) no-repeat center / cover;
   }
 
-  .bottom-hero .hero-img {
-    height: 600px;
-    background: url(../img/img-pacotes-desktop.png) no-repeat center / cover;
-  }
-
   .hero-text {
     padding: 88px 120px;
   }
 
   .travel-packages .hero-img {
+    height: 600px;
     background: url(../img/conheca-japao-tablet.jpg) no-repeat center / cover;
   }
 
@@ -132,10 +128,23 @@
   .travel-packages .hero-img {
     background: url(../img/conheca-japao-desktop.jpg) no-repeat center / cover;
   }
+  .travel-packages .hero-content {
+    /* width: 1200px; */
+    padding: 150px 120px 170px;
+    margin: 0 auto;
+  }
+
+  .travel-packages .hero-content p{
+    width: 570px;
+  }
 }
 
 @media screen and (min-width: 1920px) {
   .hero-text {
     padding: 88px 160px;
+  }
+
+  .travel-packages .hero-content {
+    width: 1200px;
   }
 }
