@@ -84,6 +84,20 @@
     padding: 88px 60px;
     font-size: 32px;
   }
+
+  .travel-packages .hero-img {
+    background: url(../img/conheca-japao.png) no-repeat center / cover;
+    height: 620px;
+  }
+
+  .travel-packages .hero-content {
+    padding: 210px 70px 108px 120px;
+  }
+
+  .travel-packages .hero-content p {
+  font-size: 32px;
+  line-height: 52px;
+}
 }
 
 @media screen and (min-width: 1024px) {
@@ -103,6 +117,20 @@
 
   .hero-text {
     padding: 88px 120px;
+  }
+
+  .travel-packages .hero-img {
+    background: url(../img/conheca-japao-tablet.jpg) no-repeat center / cover;
+  }
+
+  .travel-packages .hero-content {
+    padding: 210px 70px 108px 120px;
+  }
+}
+
+@media screen and (min-width: 1440px) {
+  .travel-packages .hero-img {
+    background: url(../img/conheca-japao-desktop.jpg) no-repeat center / cover;
   }
 }
 
